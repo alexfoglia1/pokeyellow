@@ -3,13 +3,13 @@ PlayPikachuSoundClip::
 	 ; --- salva il cry richiesto (in E) ---
 	 push de
 
-	 ; --- riproduci prima lo "Spica" (senza pointer table) ---
+
 	 ld b, BANK(PikachuCrySpica)
 	 ld hl, PikachuCrySpica
 	 ld c, $4
 	 call PlayPikachuPCM
  
-	 ; --- ripristina il cry richiesto ---
+
 	 pop de
 	
 	ld a, e
