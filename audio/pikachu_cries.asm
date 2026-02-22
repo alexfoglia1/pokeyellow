@@ -9,6 +9,9 @@ ENDM
 
 SECTION "Pikachu Cries 1", ROMX
 
+PikachuCrySpica::
+	pcm INCBIN "audio/pikachu_cries/pikachu_cry_0.pcm"
+
 PikachuCry1::
 	pcm INCBIN "audio/pikachu_cries/pikachu_cry_1.pcm"
 
